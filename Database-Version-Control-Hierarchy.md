@@ -1,0 +1,45 @@
+
+# -ProjectName:EnterpriseDataHub
+## --Respoistory:EnterpriseDataHub
+## --Branch:Database
+## --Folder:Schema
+
+## --Subfolders:Database-Object-Types
+* SCHEMAS
+* OBJECTS
+* TABLES
+* EXTERNAL_TABLES
+* VIEWS
+* MATERIALIZED_VIEWS
+* MASKING_POLICIES
+* ROW_ACCESS_POLICIES
+* COLUMNS
+* FILE_FORMATS
+* SEQUENCES
+* STAGES
+* TAGS
+* PIPES
+* STREAMS
+* TASKS
+* USER_FUNCTIONS
+* FUNCTIONS
+* PROCEDURES
+* ADHOC_OTHERS
+
+## --Subfolders:Account-Operations
+
+* PARAMETERS
+* CONNECTIONS
+* GLOBAL_ACCOUNTS
+* REGIONS
+* REPLICATION_ACCOUNTS
+* REPLICATION_DATABASES
+* ADHOC_OTHERS
+
+## --Subfolders:Session-User-Operation
+
+* PARAMETERS
+* VARIABLES
+* TRANSACTIONS
+* LOCKS
+* ADHOC_OTHERS
