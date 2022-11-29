@@ -2,8 +2,35 @@ Welcome to the CI-CD-for-Databases wiki!
 ## Common DevOps-Database Design Patterns
 
 ## A Standard Pipeline
+typically a standard pipeline consists of a DEV database, a TEST database, and a PROD database because it is important to have a database in each environment where the application is deployed.
+
+This enables automation to deploy both application and database changes for each environment:
+![](https://github.com/senthilkumarsomasun/CI-CD-for-Databases/blob/main/documents/commonpipeline.jpg)
+
+## A Simple Pipeline 
+
+team is working on a new application and creates a new database for each environment. His team adopted a simple pipeline pattern:
+Changes arrive in a "release" branch which triggers deployment to the DEV environment and creates an artifact.
+Then the latest artifact is deployed to the TEST environment for testing the changes and then is approved.
+On the release date, the approved tested artifact is deployed to the PROD environment.
+
+![](https://github.com/senthilkumarsomasun/CI-CD-for-Databases/blob/main/documents/simplepipeline.jpg)
 
 
+## Branch-based Pipeline
+
+team has mature source code knowledge. They use source code branches as a way to promote changes from one environment to another. They leverage this knowledge in adopting database change automation: 
+
+![](https://github.com/senthilkumarsomasun/CI-CD-for-Databases/blob/main/documents/branchbasedpipeline.jpg)
+
+
+## Parallel Development Pipeline
+
+ team works on multiple releases simultaneously, typically releasing on alternate schedules. Her team extended their parallel development for database change automation.
+
+This pattern requires establishing and keeping in sync multiple DEV and QA databases to support multiple release work streams.  
+
+![](https://github.com/senthilkumarsomasun/CI-CD-for-Databases/blob/main/documents/parllelDevlopment.jpg)
 
 ### Using Liquibase with [Snowflake](https://www.snowflake.com/)
 
