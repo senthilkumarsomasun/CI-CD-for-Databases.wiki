@@ -26,7 +26,7 @@ team has mature source code knowledge. They use source code branches as a way to
 
 ## Parallel Development Pipeline
 
- team works on multiple releases simultaneously, typically releasing on alternate schedules. Her team extended their parallel development for database change automation.
+ the team works on multiple releases simultaneously, typically releasing on alternate schedules. Her team extended their parallel development for database change automation.
 
 This pattern requires establishing and keeping in sync multiple DEV and QA databases to support multiple release work streams.  
 
@@ -57,6 +57,7 @@ Liquibase is an open-source database migration tool that provides organizations 
     XML
     YAML
     JSON
+
 ## How Liquibase Works
 There are two main mechanisms, or concepts, that are the foundation of Liquibase. These two concepts are:
 
