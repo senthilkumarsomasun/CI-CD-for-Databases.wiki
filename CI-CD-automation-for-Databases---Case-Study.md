@@ -1,5 +1,5 @@
 Welcome to the CI-CD-for-Databases wiki!
-## Common DevOps-Database Design Patterns
+# Common DevOps-Database Design Patterns
 
 ## A Standard Pipeline
 typically a standard pipeline consists of a DEV database, a TEST database, and a PROD database because it is important to have a database in each environment where the application is deployed.
@@ -32,11 +32,11 @@ This pattern requires establishing and keeping in sync multiple DEV and QA datab
 
 ![](https://github.com/senthilkumarsomasun/CI-CD-for-Databases/blob/main/documents/parllelDevlopment.jpg)
 
-### Using Liquibase with [Snowflake](https://www.snowflake.com/)
+# Using Liquibase with [Snowflake](https://www.snowflake.com/)
 
 Snowflake enables data storage, processing, and analytic solutions and runs on the cloud infrastructure. Snowflake is a software-as-a-service (SaaS) that offers:
 
-## What is Liquibase?
+# What is Liquibase?
 Liquibase is an open-source database migration tool that provides organizations with an effortless way to track, version, and deploy database schema changes. It is different than other database migration tools because the software understands the changes you are making based on how you specify those changes.
 
     Liquibase uses commands and Change Types (changes to database schemas) that allow you to specify what you need Liquibase to do and how you want it to be done.
